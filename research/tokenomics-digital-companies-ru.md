@@ -22,6 +22,7 @@
 
 - Датасет ПДК-001, версия 1.1 (CC BY 4.0): DOI [10.5281/zenodo.24907705](https://doi.org/10.5281/zenodo.24907705)
 - Каталог GitHub: [`datasets/pdk-001/`](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks/tree/main/datasets/pdk-001) · релиз [`pdk-001-v1.1`](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks/releases/tag/pdk-001-v1.1)
+- Таблица экспериментальных конфигураций (прямая ссылка): [§3 Experimental configurations](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks/tree/main/datasets/pdk-001#3-experimental-configurations)
 - Ранее опубликованная серия сравнений (Strata и Ollama): DOI [10.5281/zenodo.24739671](https://doi.org/10.5281/zenodo.24739671)
 
 ## Смежные материалы

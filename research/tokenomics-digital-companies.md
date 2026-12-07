@@ -22,6 +22,7 @@ All configuration-study figures are reproducible from the open kit:
 
 - Dataset PDK-001, version 1.1 (CC BY 4.0): DOI [10.5281/zenodo.24907705](https://doi.org/10.5281/zenodo.24907705)
 - GitHub directory: [`datasets/pdk-001/`](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks/tree/main/datasets/pdk-001) · release [`pdk-001-v1.1`](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks/releases/tag/pdk-001-v1.1)
+- Experimental configuration table (direct link): [§3 Experimental configurations](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks/tree/main/datasets/pdk-001#3-experimental-configurations)
 - Earlier published benchmark series (Strata vs Ollama): DOI [10.5281/zenodo.24739671](https://doi.org/10.5281/zenodo.24739671)
 
 ## Related readings
