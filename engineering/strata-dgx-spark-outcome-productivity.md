@@ -16,13 +16,25 @@ Initially, I experimented with different language models and used Ollama. As my 
 
 One of my first lines of research was to compare inference engines on identical hardware using the same language model.
 
-In one previously published comparison, I obtained the following results:
+In one previously published comparison, dated **24 November 2026** and carried out as a **separate study** ([Qwen3.8-Flash-Next UD-Q2_K_XL: Strata vs Ollama](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks/blob/main/reports/flash-next/README.md)), I obtained the following wall times:
+
+| Workload | Ollama | Strata |
+|---|---:|---:|
+| Direct API requests | 223.8 s | 93.9 s |
+| Hermes agent tasks | 157.3 s | 166.6 s |
+| Total | 381.1 s | 260.5 s |
 
 | Metric | Ollama | Strata |
 |---|---:|---:|
-| Total time to complete 15 tasks | 381.1 s | 260.5 s |
 | Relative productivity on this workload | 1.00 | 1.46 |
-| Reduction in completion time | — | 31.6% |
+| Reduction in total completion time | — | 31.6% |
+
+To be explicit about what these numbers do and do not mean:
+
+- the engine comparison was run on 24 November 2026 within a separate study, not as part of the PDK-001 experiment;
+- the ×1.46 speedup applies to the **mixed workload** shown above, not to AI-employee work alone (on the Hermes agent-task subtotal Ollama was marginally ahead);
+- **all PDK-001 experimental runs were conducted on Strata**;
+- the ×3.72 gain in outcome productivity reported for PDK-001 comes from optimization of the compute configuration **inside Strata**, not from the Ollama-to-Strata switch.
 
 What interested me most, however, was not the speedup itself but the ability to manage the allocation of computing resources. Strata allowed me to experiment with expert-weight residency, cache settings, prompt processing, and parallel inference.
 
