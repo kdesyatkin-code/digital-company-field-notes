@@ -42,6 +42,7 @@
 | Материал | Язык | Статус |
 |---|---|---|
 | Научная статья «Токеномика цифровых компаний: полезный интеллектуальный продукт и его цена в токенах» — описание: [EN](research/tokenomics-digital-companies.md) · [RU](research/tokenomics-digital-companies-ru.md) | EN основной, RU дополнительный | препринт Zenodo, DOI [10.5281/zenodo.24912498](https://doi.org/10.5281/zenodo.24912498) (один DOI на обе редакции); PDF-файлы в записи Zenodo |
+| Концептуальная исследовательская работа «От ИИ-агентов к цифровой компании: семь гипотез продуктивного коллективного труда»: [EN](research/seven-hypotheses-collective-work.md) · [RU](research/seven-hypotheses-collective-work-ru.md) | EN основной, RU дополнительный | рабочий документ v1.3, не рецензирован; DOI [10.5281/zenodo.24987108](https://doi.org/10.5281/zenodo.24987108) (одна двуязычная работа) |
 | Авторская рубрика «Чему меня научили эксперименты с цифровой компанией», выпуск 1 — «Как исследования изменили мой подход к выбору языковой модели»: [EN](rubrics/01-model-choice.md) · [RU](rubrics/01-model-choice-ru.md) | двуязычная редакция со взаимными ссылками | опубликовано 07.12.2026 |
 | Инженерная статья — «How Strata Helped Increase My Digital Company's Outcome Productivity on NVIDIA DGX Spark»: [EN](engineering/strata-dgx-spark-outcome-productivity.md) | только английский | опубликовано 07.12.2026 |
 
